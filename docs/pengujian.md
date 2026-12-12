@@ -2,6 +2,10 @@
 
 12 Desember 2026 · HTTPS localhost port 3543 · 34/34 PASS
 
+[Laporan PDF](Laporan_Praktikum07_240104040190_Aby_Wahyudi.pdf) · [34 respons dan alasan hasil uji](respons-api.md) · [Analisis dan refleksi](refleksi.md)
+
+Bukti antarmuka berasal dari sesi port 3543. Perekaman ulang body respons memakai proses terpisah pada port 13543 dengan data awal yang sama. Nomor uji sesuai dengan matriks di bawah.
+
 ## Alur di Microsoft Edge
 
 | Kondisi | Hasil |

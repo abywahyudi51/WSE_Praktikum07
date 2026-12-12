@@ -3,6 +3,8 @@
 **Aby Wahyudi** · 240104040190 · TI 24B  
 Web Service Engineering · Muhayat, M.IT
 
+[Laporan PDF](docs/Laporan_Praktikum07_240104040190_Aby_Wahyudi.pdf) · [Body respons API](docs/respons-api.md) · [Refleksi 19–28](docs/refleksi.md)
+
 Pembaca mencari judul dan melihat ketersediaan buku. Admin juga dapat menambah buku dari halaman katalog. REST dan GraphQL mendukung perubahan serta penghapusan lewat API.
 
 ![Katalog admin dalam mode REST](docs/screenshots/05-admin-rest.png)
