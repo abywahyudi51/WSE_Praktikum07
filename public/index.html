@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Perpustakaan Kampus</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand"><span class="mark" aria-hidden="true"></span>Perpustakaan Kampus</div>
+      <div class="profile">
+        <span id="account">Belum login</span>
+        <button id="logout" hidden>Logout</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <form id="signIn" class="card">
+      <h1>Masuk ke katalog</h1>
+      <label>Pengguna
+        <select id="username" autocomplete="username">
+          <option value="pembaca">Pembaca</option>
+          <option value="admin">Admin</option>
+        </select>
+      </label>
+      <label>Kata sandi
+        <input id="password" type="password" autocomplete="current-password" required>
+      </label>
+      <button id="login">Login</button>
+      <p id="notice" role="alert"></p>
+    </form>
+    <div id="workspace" hidden>
+      <div class="heading">
+        <h1>Katalog buku</h1>
+        <label class="mode">Mode API
+          <select id="mode"><option value="rest">REST</option><option value="graphql">GraphQL</option></select>
+        </label>
+      </div>
+      <div class="layout">
+        <section class="card" aria-label="Daftar buku">
+          <form id="filter">
+            <input type="search" aria-label="Pencarian judul" id="search" maxlength="80" placeholder="Cari judul buku">
+            <button id="load" disabled>Muat katalog</button>
+          </form>
+          <p id="status" role="status"></p>
+          <ul id="books"></ul>
+        </section>
+        <form class="card" id="adminPanel" hidden>
+          <h2>Tambah buku</h2>
+          <label>Judul buku<input id="judul" maxlength="120" required placeholder="Masukkan judul"></label>
+          <label class="check"><input type="checkbox" id="tersedia" checked> Tersedia</label>
+          <button id="add">Tambah buku</button>
+        </form>
+      </div>
+    </div>
+    <footer>Web Service Engineering &nbsp; / &nbsp; Praktikum 07</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+> praktikum07-integrasi-api@1.0.0 testapi
+> node --env-file=.env tests/test-api.cjs
+
+PASS | Health | 200 | harapan 200
+PASS | REST tanpa token | 401 TOKEN_REQUIRED | harapan 401 TOKEN_REQUIRED
+PASS | GraphQL tanpa token | 401 TOKEN_REQUIRED | harapan 401 TOKEN_REQUIRED
+PASS | Login pembaca | 200 | harapan 200
+PASS | REST baca pembaca | 200 | harapan 200
+PASS | REST tambah pembaca | 403 FORBIDDEN | harapan 403 FORBIDDEN
+PASS | GraphQL sama dengan REST | 200 | harapan 200
+PASS | Mutation pembaca | 200 FORBIDDEN | harapan 200 FORBIDDEN
+PASS | Data tetap setelah penolakan | 200 | harapan 200
+PASS | Login admin | 200 | harapan 200
+PASS | GraphQL tambah admin | 200 | harapan 200
+PASS | REST baca hasil GraphQL | 200 | harapan 200
+PASS | REST hapus admin | 204 | harapan 204
+PASS | Detail setelah dihapus | 200 | harapan 200
+PASS | REST tambah dan Location | 201 | harapan 201
+PASS | REST ubah ketersediaan | 200 | harapan 200
+PASS | GraphQL baca hasil REST | 200 | harapan 200
+PASS | GraphQL ubah | 200 | harapan 200
+PASS | GraphQL hapus | 200 | harapan 200
+PASS | REST setelah dihapus | 404 BOOK_NOT_FOUND | harapan 404 BOOK_NOT_FOUND
+PASS | Variabel GraphQL salah | 400 GRAPHQL_ERROR | harapan 400 GRAPHQL_ERROR
+PASS | Dokumen terlalu panjang | 400 INVALID_GRAPHQL_REQUEST | harapan 400 INVALID_GRAPHQL_REQUEST
+PASS | Batas jumlah field | 400 QUERY_TOO_COMPLEX | harapan 400 QUERY_TOO_COMPLEX
+PASS | Judul kosong | 400 INVALID_BOOK | harapan 400 INVALID_BOOK
+PASS | Tipe string | 400 INVALID_BOOK | harapan 400 INVALID_BOOK
+PASS | ID tambahan | 400 INVALID_BOOK | harapan 400 INVALID_BOOK
+PASS | JSON rusak | 400 INVALID_JSON | harapan 400 INVALID_JSON
+PASS | Body di atas 10 KB | 413 PAYLOAD_TOO_LARGE | harapan 413 PAYLOAD_TOO_LARGE
+PASS | ID tidak valid | 400 INVALID_ID | harapan 400 INVALID_ID
+PASS | Katalog kembali seperti awal | 200 | harapan 200
+PASS | Logout pembaca | 204 | harapan 204
+PASS | Token lama pembaca | 401 INVALID_TOKEN | harapan 401 INVALID_TOKEN
+PASS | Logout admin | 204 | harapan 204
+PASS | Token lama admin | 401 INVALID_TOKEN | harapan 401 INVALID_TOKEN
+HASIL: 34/34 PASS
